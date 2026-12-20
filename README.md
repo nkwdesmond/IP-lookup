@@ -1,2 +1,2 @@
 # IP-lookup
-Lookup IP address information using ipinfo.io
+[Lookup](https://nkwdesmond.github.io/IP-lookup/) IP address information using ipinfo.io
